@@ -12,7 +12,7 @@
 <br><br>
 
 ## 다운로드
-- JE 26.3: <https://github.com/Triton365/BlockState/releases/download/v1.1.2/BlockState_26.3.zip>
+- JE 26.4: <https://github.com/Triton365/BlockState/releases/download/v1.1.2/BlockState_26.4.zip>
 
 이전 버전의 팩들은 [Releases](https://github.com/Triton365/BlockState/releases) 페이지에서 확인할 수 있습니다.
 
